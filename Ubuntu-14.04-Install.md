@@ -6,6 +6,6 @@
 
 4 Edit Settings.cs, change usernames and passwords on lines 14, 17 and 18
 
-5 Run 'xbuild csharpHitbox.csproj'
+5 Run 'xbuild /p:Configuration=Release csharpHitbox.csproj'
 
 6 To finally run, execute the following, 'mono /bin/Debug/csharpHitbox.exe'
